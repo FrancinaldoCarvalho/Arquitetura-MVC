@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\franc\\Desktop\\C-Sharp\\MVC\\LHPet\\LHPet.csproj",
+      "projectUniqueName": "C:\\Users\\franc\\Desktop\\UC12- Codificação para Back-End- C#\\C-Sharp\\MVC\\LHPet\\LHPet.csproj",
       "projectName": "LHPet",
-      "projectPath": "C:\\Users\\franc\\Desktop\\C-Sharp\\MVC\\LHPet\\LHPet.csproj",
+      "projectPath": "C:\\Users\\franc\\Desktop\\UC12- Codificação para Back-End- C#\\C-Sharp\\MVC\\LHPet\\LHPet.csproj",
       "packagesPath": "C:\\Users\\franc\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\franc\\Desktop\\C-Sharp\\MVC\\LHPet\\obj\\",
+      "outputPath": "C:\\Users\\franc\\Desktop\\UC12- Codificação para Back-End- C#\\C-Sharp\\MVC\\LHPet\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\franc\\AppData\\Roaming\\NuGet\\NuGet.Config"
